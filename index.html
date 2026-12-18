@@ -10,8 +10,9 @@
   <link rel="icon" href="art/mark.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/Serif.woff" as="font" type="font/woff" crossorigin>
   <link rel="preload" href="fonts/DMSans_400Regular.woff" as="font" type="font/woff" crossorigin>
-  <link rel="stylesheet" href="style.css?v=d1fcc0c5">
+  <link rel="stylesheet" href="style.css?v=ee5dd4ee4c">
   <script defer src="main.js"></script>
+  <script defer src="examples/illustrations.js"></script>
 </head>
 <body>
   <a class="skip" href="#portfolio">Skip to projects</a>
@@ -84,7 +85,7 @@
     <option value="">All topics</option><option>Artificial intelligence</option><option>Data science</option><option>Engineering</option><option>Strategic decisions</option>
     </select></label><label class="field"><svg aria-hidden="true" class="icon method" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 6H21M3 6h1.5m9 6H3m18 0h-3.5m-7 6H21M3 18h3.5"/><circle cx="6.5" cy="6" r="2"/><circle cx="15.5" cy="12" r="2"/><circle cx="8.5" cy="18" r="2"/></svg><span aria-hidden="true">All methods</span><svg aria-hidden="true" class="icon chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
     <select name="method" aria-label="Technical method" aria-controls="project-list">
-    <option value="">All methods</option><option>API design</option><option>Browser automation</option><option>C++</option><option>Computer vision</option><option>Deep learning</option><option>Evidence verification</option><option>Experiments</option><option>Game theory</option><option>Information retrieval</option><option>Language models</option><option>Numerical simulation</option><option>Python</option><option>Scenario analysis</option><option>Signal analysis</option><option>Spatial analysis</option><option>Utility modelling</option>
+    <option value="">All methods</option><option>API design</option><option>Browser automation</option><option>C++</option><option>Computer vision</option><option>Deep learning</option><option>Evidence verification</option><option>Experiments</option><option>Game theory</option><option>Information retrieval</option><option>Language models</option><option>Numerical simulation</option><option>Python</option><option>Scenario analysis</option><option>Spatial analysis</option><option>Utility modelling</option>
     </select></label><label class="field"><svg aria-hidden="true" class="icon type" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7V5c0-1 .7-1.5 1.5-1.5H9L11.5 6h9c.9 0 1.5.7 1.5 1.5v11c0 1-.7 1.5-1.5 1.5h-17C2.6 20 2 19.3 2 18.5V7Z"/><path d="M2 9h20"/></svg><span aria-hidden="true">All types</span><svg aria-hidden="true" class="icon chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
     <select name="type" aria-label="Project type" aria-controls="project-list">
     <option value="">All types</option><option>Industry project</option><option>Journal article</option><option>Master’s project</option><option>Research collaboration</option><option>Software</option>
@@ -99,7 +100,7 @@
           <div class="selected-filters"></div>
           <button id="clear" type="button">Clear filters</button>
         </div>
-        <p id="results" aria-live="polite" aria-atomic="true" class="sr">10 projects</p>
+        <p id="results" aria-live="polite" aria-atomic="true" class="sr">9 projects</p>
         <div id="project-list"><article class="project" data-topics="Strategic decisions|Artificial intelligence" data-methods="Game theory|Scenario analysis|Python" data-type="Research collaboration">
     <a href="#project-coalitions" class="card open-project" data-id="coalitions" aria-labelledby="title-coalitions" aria-describedby="status-coalitions">
       <div class="study artwork-3" aria-hidden="true"></div>
@@ -117,7 +118,8 @@
       <h3>Research question</h3><p>If an AI safety effort needs a minimum level of participation to succeed, who has an incentive to join?</p>
       <h3>Methods</h3><p>I drew on models of climate cooperation to simulate decisions about joining a coalition. I varied the threshold for collective success and compared the incentives facing individual participants in Python.</p>
       <h3>Outcome</h3><p>The collaboration produced a computational model and a comparison of participation incentives across different thresholds. The model describes choices under specified assumptions about the actors.</p>
-      
+      <div class="example" data-example="coalition"><div class="eyebrow">Illustrative model</div><h3>When would you join?</h3><p>Everyone gets 10 points if at least four people join. Each member pays 3 points, even if the group falls short.</p><label>Other members<span class="reading"></span><input type="range" min="0" max="6" step="1" value="3" data-unit=""></label><output aria-live="polite"><strong></strong><span></span></output><small>A simplified public goods game with invented payoffs. The collaboration used a separate model.</small></div>
+      <div class="resources"><a href="https://github.com/YushenSun/yushensun.github.io/blob/main/examples/illustrations.js" class="btn primary" target="_blank" rel="noopener noreferrer">Demo code · GitHub <span aria-hidden="true">↗</span></a></div>
     </div>
   </article>
 <article class="project" data-topics="Data science|Artificial intelligence" data-methods="Computer vision|Deep learning|Spatial analysis" data-type="Master’s project">
@@ -136,8 +138,9 @@
       <ul class="tags" aria-label="Methods"><li>Computer vision</li><li>Deep learning</li><li>Spatial analysis</li></ul>
       <h3>Research question</h3><p>Could a classifier count animals in satellite images by estimating how many appear in each small tile?</p>
       <h3>Methods</h3><p>For my UCL master’s dissertation, I processed three WorldView-3 scenes, split them into smaller tiles and annotated them. I explored object detection and trained a convolutional neural network to classify tiles by animal count.</p>
-      <h3>Outcome</h3><p>Across 48 labelled tiles, the classifier estimated 31 animals against a reference count of 36. It missed animals in seven single-animal tiles and overcounted in five others. The total masks errors in both directions. I also examined how groups and tile boundaries complicate counting.</p>
-      <div class="resources"><a class="btn primary" href="slides/UCL-Wildlife-Defence.pdf" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="icon book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6C9 4 5 4 2 5v14c3-1 7-1 10 1 3-2 7-2 10-1V5c-3-1-7-1-10 1Zm0 0v14"/></svg>View slides (PDF)</a><a class="btn" href="slides/UCL-Wildlife-Defence.pptx" download>Download PPTX</a></div>
+      <h3>Outcome</h3><p>Across 48 labelled tiles, the classifier estimated 31 animals against a reference count of 36. The model counted 33 of 48 tiles exactly. It undercounted by 10 animals across some tiles and overcounted by 5 across others. The Python audit reproduces these totals from slide 10.</p>
+
+      <div class="resources"><a class="btn primary" href="slides/UCL-Wildlife-Defence.pdf" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="icon book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6C9 4 5 4 2 5v14c3-1 7-1 10 1 3-2 7-2 10-1V5c-3-1-7-1-10 1Zm0 0v14"/></svg>View slides (PDF)</a><a class="btn" href="slides/UCL-Wildlife-Defence.pptx" download>Download PPTX</a><a href="https://github.com/YushenSun/yushensun.github.io/blob/main/examples/wildlife_counts.py" class="btn" target="_blank" rel="noopener noreferrer">Count audit · Python <span aria-hidden="true">↗</span></a></div>
     </div>
   </article>
 <article class="project" data-topics="Engineering" data-methods="Numerical simulation|C++" data-type="Journal article">
@@ -156,8 +159,9 @@
       <ul class="tags" aria-label="Methods"><li>Numerical simulation</li><li>C++</li></ul>
       <h3>Research question</h3><p>How can models of individual powder particles and a moving melt pool help explain the behaviour of a whole printed part?</p>
       <h3>Methods</h3><p>At TUM, I developed C++ multiphysics simulations for metal additive manufacturing and contributed to the 4C scientific computing framework. Our team studied powder behaviour, melt flow, thermal stresses and microstructure at different length scales.</p>
-      <h3>Outcome</h3><p>I co-authored a paper in GAMM-Mitteilungen describing the models and how they can work together. The paper also documents the experimental checks under way for individual models.</p>
-      <div class="resources"><a class="btn primary" href="https://doi.org/10.1002/gamm.202100014" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="icon book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6C9 4 5 4 2 5v14c3-1 7-1 10 1 3-2 7-2 10-1V5c-3-1-7-1-10 1Zm0 0v14"/></svg>Read the paper</a></div>
+      <h3>Outcome</h3><p>I co-authored a paper in GAMM-Mitteilungen describing the models and how they can work together. The paper describes experimental checks of the individual models. The GitHub link leads to the shared 4C framework. The paper’s simulation inputs are separate.</p>
+
+      <div class="resources"><a class="btn primary" href="https://doi.org/10.1002/gamm.202100014" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="icon book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6C9 4 5 4 2 5v14c3-1 7-1 10 1 3-2 7-2 10-1V5c-3-1-7-1-10 1Zm0 0v14"/></svg>Read the paper</a><a href="https://github.com/4C-multiphysics/4C" class="btn" target="_blank" rel="noopener noreferrer">4C framework · GitHub <span aria-hidden="true">↗</span></a></div>
     </div>
   </article>
 <article class="project" data-topics="Artificial intelligence|Engineering" data-methods="Browser automation|Computer vision|Python" data-type="Software">
@@ -177,6 +181,8 @@
       <h3>Engineering question</h3><p>When should a category manager investigate a product listing, and when should they question the alert itself?</p>
       <h3>Methods</h3><p>I built a read-only monitor in Python and Playwright. It checks product identifiers, compares the visible listing with a reference record and saves screenshots. It treats an alternate buying option, such as a used copy, as weaker evidence about the listed price. An optional vision model can flag details for a person to check.</p>
       <h3>Outcome</h3><p>The monitor produces a record for each product and a five-page report for the category manager. A reviewer can trace a flagged price back to the page and see why the system was uncertain before deciding whether to act.</p>
+      <div class="example"><div class="eyebrow">Test result · Synthetic data</div><h3>Same price, different decision</h3><p>For a €20 reference price, a new item at €25 triggers a 25% price alert. A used item at €25 triggers a condition check, with no price comparison. A timeout returns “unknown”.</p><small>This standalone Python example reproduces the decision rules with simplified title matching. It includes seven sample outputs and unit tests. The full application and client data remain private.</small></div>
+      <div class="resources"><a href="https://github.com/YushenSun/yushensun.github.io/tree/main/examples/storefront-watchdog" class="btn primary" target="_blank" rel="noopener noreferrer">GitHub · Python demo <span aria-hidden="true">↗</span></a><a href="https://github.com/YushenSun/yushensun.github.io/blob/main/examples/storefront-watchdog/results.json" class="btn" target="_blank" rel="noopener noreferrer">Test output <span aria-hidden="true">↗</span></a></div>
     </div>
   </article>
 <article class="project" data-topics="Artificial intelligence|Data science" data-methods="Information retrieval|Language models|Python" data-type="Software">
@@ -196,7 +202,8 @@
       <h3>Engineering question</h3><p>When a language model compares two AI policies, can a reader trace each claim to the relevant passage in the original documents?</p>
       <h3>Methods</h3><p>I built a retrieval-augmented generation (RAG) pipeline for English and Chinese policy documents. It combines keyword and semantic search, limits the model to selected evidence, and checks each citation before a report can be exported.</p>
       <h3>Outcome</h3><p>In one recorded end-to-end run, the agent used eight passages and produced seven claims that passed the citation checks. This tested the reporting workflow. Legal accuracy would need a separate evaluation.</p>
-      <div class="resources"><a class="btn primary" href="https://github.com/YushenSun/china-policy-intelligence-rag" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="icon github" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.11.79-.24.79-.55v-2.16c-3.22.7-3.9-1.37-3.9-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.17.09 1.78 1.2 1.78 1.2 1.04 1.78 2.73 1.27 3.4.97.1-.75.4-1.26.73-1.55-2.57-.29-5.28-1.29-5.28-5.73 0-1.27.45-2.3 1.2-3.12-.12-.29-.52-1.47.11-3.07 0 0 .98-.31 3.2 1.2a11.1 11.1 0 0 1 5.8 0c2.21-1.51 3.19-1.2 3.19-1.2.63 1.6.23 2.78.11 3.07.75.82 1.2 1.85 1.2 3.12 0 4.45-2.71 5.43-5.3 5.72.42.36.79 1.07.79 2.15v3.17c0 .31.21.67.8.55A11.6 11.6 0 0 0 12 .7Z"/></svg>Source code</a></div>
+
+      <div class="resources"><a class="btn primary" href="https://github.com/YushenSun/china-policy-intelligence-rag" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="icon github" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.11.79-.24.79-.55v-2.16c-3.22.7-3.9-1.37-3.9-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.17.09 1.78 1.2 1.78 1.2 1.04 1.78 2.73 1.27 3.4.97.1-.75.4-1.26.73-1.55-2.57-.29-5.28-1.29-5.28-5.73 0-1.27.45-2.3 1.2-3.12-.12-.29-.52-1.47.11-3.07 0 0 .98-.31 3.2 1.2a11.1 11.1 0 0 1 5.8 0c2.21-1.51 3.19-1.2 3.19-1.2.63 1.6.23 2.78.11 3.07.75.82 1.2 1.85 1.2 3.12 0 4.45-2.71 5.43-5.3 5.72.42.36.79 1.07.79 2.15v3.17c0 .31.21.67.8.55A11.6 11.6 0 0 0 12 .7Z"/></svg>Source code</a><a href="https://github.com/YushenSun/china-policy-intelligence-rag/blob/master/reports/real_llm/agent_workflow_metadata.json" class="btn" target="_blank" rel="noopener noreferrer">Run metadata <span aria-hidden="true">↗</span></a></div>
     </div>
   </article>
 <article class="project" data-topics="Data science|Artificial intelligence" data-methods="Evidence verification|Information retrieval|Language models|Python" data-type="Software">
@@ -216,6 +223,8 @@
       <h3>Engineering question</h3><p>How can a research team keep company records up to date without letting a single misleading search result overwrite a fact?</p>
       <h3>Methods</h3><p>I built a recurring workflow that uses search results to locate sources, then links claims to passages in the original pages. When a page is unchanged, the workflow can reuse its evidence. If a source suggests a new value, the agent sends the change to a reviewer and preserves the previous record.</p>
       <h3>Outcome</h3><p>I ran five successive cloud refreshes against a baseline of 106 companies. Each run picked up the previous state. The workflow tracks whether a source passage was located and keeps proposed changes separate from accepted records. The accuracy of the underlying claims has yet to be independently measured.</p>
+      <div class="example" data-example="evidence"><div class="eyebrow">Illustrative model</div><h3>Can the agent update this record?</h3><p>A fictional firm has Berlin as its registered city. Choose what the agent finds on its next check.</p><label>New evidence<select><option value="same">Source confirms Berlin</option><option value="changed">Source says Hamburg</option><option value="snippet">Search snippet only</option></select></label><output aria-live="polite"><strong></strong><span></span></output><small>This example illustrates the review rule using a fictional record. It runs locally without contacting any service.</small></div>
+      <div class="resources"><a href="https://github.com/YushenSun/yushensun.github.io/blob/main/examples/illustrations.js" class="btn primary" target="_blank" rel="noopener noreferrer">Demo code · GitHub <span aria-hidden="true">↗</span></a></div>
     </div>
   </article>
 <article class="project" data-topics="Strategic decisions|Artificial intelligence" data-methods="Scenario analysis|Utility modelling|Python" data-type="Industry project">
@@ -235,7 +244,8 @@
       <h3>Engineering question</h3><p>How does the ranking of policy choices change when a decision-maker gives different weight to competing national objectives?</p>
       <h3>Methods</h3><p>As an AI engineer, I translated objectives into separate components of a utility function. I implemented the models in Python and compared the same choices across geopolitical scenarios.</p>
       <h3>Outcome</h3><p>I built a set of decision models for comparing alternatives and examining which priorities drove the ranking of different choices.</p>
-      
+      <div class="example" data-example="priorities"><div class="eyebrow">Illustrative model</div><h3>Which plan should go first?</h3><p>Plan A scores 90 for speed and 40 for resilience. Plan B scores 50 and 80. Adjust the weight on speed. The remaining weight goes to resilience.</p><label>Weight on speed<span class="reading"></span><input type="range" min="0" max="100" step="5" value="60" data-unit="%"></label><output aria-live="polite"><strong></strong><span></span></output><small>This weighted average uses fictional scores. The original employer model and inputs remain private.</small></div>
+      <div class="resources"><a href="https://github.com/YushenSun/yushensun.github.io/blob/main/examples/illustrations.js" class="btn primary" target="_blank" rel="noopener noreferrer">Demo code · GitHub <span aria-hidden="true">↗</span></a></div>
     </div>
   </article>
 <article class="project" data-topics="Artificial intelligence|Engineering" data-methods="Language models|Python|API design" data-type="Software">
@@ -255,7 +265,8 @@
       <h3>Engineering question</h3><p>How can a code review service process a large set of changes while keeping each reported issue tied to a valid line of code?</p>
       <h3>Methods</h3><p>I built a FastAPI service that splits changes into smaller review jobs and streams progress using server-sent events. The service checks model-reported file names and line numbers against the original changes.</p>
       <h3>Outcome</h3><p>The prototype supports repeatable tests with a deterministic reviewer and a separate language model option. It replays completed event streams and reuses identical requests. Job state is held in memory for a single running process.</p>
-      <div class="resources"><a class="btn primary" href="https://github.com/YushenSun/xsolla-ai-diff-review" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="icon github" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.11.79-.24.79-.55v-2.16c-3.22.7-3.9-1.37-3.9-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.17.09 1.78 1.2 1.78 1.2 1.04 1.78 2.73 1.27 3.4.97.1-.75.4-1.26.73-1.55-2.57-.29-5.28-1.29-5.28-5.73 0-1.27.45-2.3 1.2-3.12-.12-.29-.52-1.47.11-3.07 0 0 .98-.31 3.2 1.2a11.1 11.1 0 0 1 5.8 0c2.21-1.51 3.19-1.2 3.19-1.2.63 1.6.23 2.78.11 3.07.75.82 1.2 1.85 1.2 3.12 0 4.45-2.71 5.43-5.3 5.72.42.36.79 1.07.79 2.15v3.17c0 .31.21.67.8.55A11.6 11.6 0 0 0 12 .7Z"/></svg>Source code</a></div>
+
+      <div class="resources"><a class="btn primary" href="https://github.com/YushenSun/xsolla-ai-diff-review" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="icon github" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.11.79-.24.79-.55v-2.16c-3.22.7-3.9-1.37-3.9-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.17.09 1.78 1.2 1.78 1.2 1.04 1.78 2.73 1.27 3.4.97.1-.75.4-1.26.73-1.55-2.57-.29-5.28-1.29-5.28-5.73 0-1.27.45-2.3 1.2-3.12-.12-.29-.52-1.47.11-3.07 0 0 .98-.31 3.2 1.2a11.1 11.1 0 0 1 5.8 0c2.21-1.51 3.19-1.2 3.19-1.2.63 1.6.23 2.78.11 3.07.75.82 1.2 1.85 1.2 3.12 0 4.45-2.71 5.43-5.3 5.72.42.36.79 1.07.79 2.15v3.17c0 .31.21.67.8.55A11.6 11.6 0 0 0 12 .7Z"/></svg>Source code</a><a href="https://github.com/YushenSun/xsolla-ai-diff-review/blob/main/SUBMISSION.md" class="btn" target="_blank" rel="noopener noreferrer">Design & tests <span aria-hidden="true">↗</span></a></div>
     </div>
   </article>
 <article class="project" data-topics="Engineering" data-methods="Numerical simulation|Experiments" data-type="Journal article">
@@ -275,29 +286,11 @@
       <h3>Research question</h3><p>Can the layout of a network of narrow air channels prevent sound from travelling through it in any direction at particular frequencies?</p>
       <h3>Methods</h3><p>Our team combined numerical calculations and physical experiments on repeating two-dimensional networks. We studied geometric frustration, where the arrangement of connections makes local wave conditions incompatible with one another.</p>
       <h3>Outcome</h3><p>We showed that geometric frustration can create frequency bands in which sound cannot propagate through the network. I co-authored the resulting paper in Physical Review Letters.</p>
-      <div class="resources"><a class="btn primary" href="https://dash.harvard.edu/entities/publication/a3cd2db4-8c6c-4354-97cb-ce488316c478" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="icon book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6C9 4 5 4 2 5v14c3-1 7-1 10 1 3-2 7-2 10-1V5c-3-1-7-1-10 1Zm0 0v14"/></svg>Read the paper</a></div>
+      <div class="example" data-example="frustration"><div class="eyebrow">Illustrative model</div><h3>Why does the shape of a loop matter?</h3><p>Give neighbouring nodes opposite signs. Follow the signs around the loop and check the final connection back to the first node.</p><label>Nodes in the loop<span class="reading"></span><input type="range" min="3" max="8" step="1" value="3" data-unit=""></label><output aria-live="polite"><strong></strong><span></span></output><small>A geometric analogy for frustration. Calculating the acoustic spectrum requires the physical model described in the paper.</small></div>
+      <div class="resources"><a class="btn primary" href="https://dash.harvard.edu/entities/publication/a3cd2db4-8c6c-4354-97cb-ce488316c478" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="icon book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6C9 4 5 4 2 5v14c3-1 7-1 10 1 3-2 7-2 10-1V5c-3-1-7-1-10 1Zm0 0v14"/></svg>Read the paper</a><a href="https://github.com/YushenSun/yushensun.github.io/blob/main/examples/illustrations.js" class="btn" target="_blank" rel="noopener noreferrer">Demo code · GitHub <span aria-hidden="true">↗</span></a></div>
     </div>
   </article>
-<article class="project" data-topics="Engineering|Data science" data-methods="Signal analysis" data-type="Industry project">
-    <a href="#project-rail" class="card open-project" data-id="rail" aria-labelledby="title-rail" aria-describedby="status-rail">
-      <div class="study artwork-6" aria-hidden="true"></div>
-      <div class="copy">
-        <div class="kicker" id="status-rail">Engineering diagnostics<span class="sr"> · Completed</span></div>
-        <h3 id="title-rail">Railway wheel monitoring</h3>
-        <p>Which inspection signals help engineers decide when a wheel needs attention?</p>
-        <div class="card-foot"><span>Industry project &nbsp;·&nbsp; 2017–2019</span><span class="expand"><svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></span></div>
-      </div>
-    </a>
-    <div id="project-rail" class="record" data-status="Completed">
-      <h2>Railway wheel monitoring</h2>
-      <p class="org">China Academy of Railway Sciences · 2017–2019</p>
-      <ul class="tags" aria-label="Methods"><li>Signal analysis</li></ul>
-      <h3>Engineering question</h3><p>How can an engineer assess wheel condition from inspection signals without damaging the wheel?</p>
-      <h3>Methods</h3><p>I maintained a wheel condition-monitoring system and analysed signals collected during non-destructive testing of locomotive wheels.</p>
-      <h3>Outcome</h3><p>My work supported the operation of the monitoring system and provided inspection evidence for maintenance decisions.</p>
-      
-    </div>
-  </article></div>
+</div>
         <div class="empty" hidden><h3>No projects match these filters</h3><p>Try removing a filter or browse the full collection.</p><button type="button" id="restore" class="btn">Show all projects</button></div>
       </div>
     </section>
@@ -337,6 +330,7 @@
             <ol>
               <li><span>2022 – 2023</span><h4>University College London</h4><p>MSc in Spatio-temporal Analytics and Big Data Mining, Merit</p></li>
               <li><span>2017</span><h4>Tsinghua University</h4><p>Master’s degree in Mechanical Engineering</p></li>
+              <li><span>2014</span><h4>Harvard University</h4><p>Undergraduate exchange programme in mechanics<br>Bertoldi Group, during my BEng at Tsinghua</p></li>
               <li><span>2014</span><h4>Tsinghua University</h4><p>BEng in Engineering Mechanics<br>Tsien Excellence in Engineering Program</p></li>
             </ol>
           </div>
@@ -346,8 +340,7 @@
               <li><span>2025 – 2026</span><h4>Potsdam Institute for Climate Impact Research</h4><p>Research collaborator in AI governance</p></li>
               <li><span>2024 – 2025</span><h4>Beijing QWorldMap Tech</h4><p>AI engineer in strategic modelling</p></li>
               <li><span>2019 – 2022</span><h4>Technical University of Munich</h4><p>Research assistant in computational mechanics</p></li>
-              <li><span>2017 – 2019</span><h4>China Academy of Railway Sciences</h4><p>Assistant engineer in railway wheel monitoring</p></li>
-              <li><span>2014</span><h4>Harvard University</h4><p>Visiting researcher, Bertoldi Group</p></li>
+              <li><span>2017 – 2019</span><h4>China Academy of Railway Sciences</h4><p>Assistant engineer</p></li>
             </ol>
           </div>
         </div>

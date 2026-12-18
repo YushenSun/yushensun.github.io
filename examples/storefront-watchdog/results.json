@@ -1,0 +1,47 @@
+{
+  "new_at_20": {
+    "status": "healthy",
+    "change_percent": 0.0,
+    "flags": []
+  },
+  "new_at_24": {
+    "status": "healthy",
+    "change_percent": 20.0,
+    "flags": []
+  },
+  "new_at_25": {
+    "status": "warning",
+    "change_percent": 25.0,
+    "flags": [
+      "PRICE_DEVIATION_GT_20"
+    ]
+  },
+  "used_at_25": {
+    "status": "warning",
+    "change_percent": null,
+    "flags": [
+      "USED_PURCHASE_OFFER"
+    ]
+  },
+  "no_reading": {
+    "status": "unknown",
+    "change_percent": null,
+    "flags": [
+      "EXTRACTION_INCOMPLETE"
+    ]
+  },
+  "timeout": {
+    "status": "unknown",
+    "change_percent": null,
+    "flags": [
+      "INSPECTION_BLOCKED"
+    ]
+  },
+  "missing_listing": {
+    "status": "broken",
+    "change_percent": null,
+    "flags": [
+      "PAGE_NOT_FOUND"
+    ]
+  }
+}

@@ -400,14 +400,7 @@ footer a{white-space:nowrap}
 .study.watchdog-image:before,.study.market-image:before{width:101%;aspect-ratio:2;height:100%;background-size:cover;background-position:center}
 .study.watchdog-image:before{background-image:url("art/storefront.svg")}
 .study.market-image:before{background-image:url("art/evidence.svg")}
-@media(min-width:900px){
- .selections[hidden]~#project-list:not(.rows){grid-template-columns:repeat(6,minmax(0,1fr))}
- .selections[hidden]~#project-list:not(.rows) .project{grid-column:span 2}
- .selections[hidden]~#project-list:not(.rows) .project:nth-child(n+7){grid-column:span 3}
- .selections[hidden]~#project-list:not(.rows) .project:nth-child(n+7) .card{display:grid;grid-template-columns:30% 1fr}
- .selections[hidden]~#project-list:not(.rows) .project:nth-child(n+7) .study{aspect-ratio:auto;height:100%}
- .selections[hidden]~#project-list:not(.rows) .project:nth-child(n+7) .study:before{width:auto;height:110%;top:50%}
-}
+
 @media(max-width:670px){footer .container{justify-content:flex-start;gap:12px 17px}footer .container>span{flex-basis:100%}footer a span{display:none}}
 #honors .two{grid-template-columns:clamp(154px,14vw,190px) 1fr 1.17fr;grid-template-areas:"photo intro awards" "photo note awards";grid-template-rows:auto 1fr;gap:25px clamp(24px,3.3vw,60px)}
 #honors .two>div:first-child{grid-area:intro}
@@ -423,3 +416,21 @@ footer a{white-space:nowrap}
 @media(max-width:1020px){#honors .two{grid-template-columns:minmax(140px,175px) 1fr;grid-template-areas:"photo intro" "photo note" "awards awards";grid-template-rows:auto auto auto;gap:26px 38px}#honors .two>div:first-child{align-self:end}#honors .awards{margin-top:10px}#honors .awards .link{display:block}#honors .awards p{font-size:1rem}}
 @media(max-width:640px){#honors .two{grid-template-columns:36% 1fr;grid-template-areas:"photo intro" "note note" "awards awards";gap:22px 18px}#honors .two>div:first-child{align-self:center}#honors h2{font-size:clamp(1.3rem,5.35vw,1.85rem)}#honors .eyebrow{font-size:.72rem;margin-bottom:10px;letter-spacing:.045em}#honors .intro{font-size:.96rem;line-height:1.46;margin-top:12px}#honors .awards .link{display:none}#honors .awards p{font-size:.89rem}}
 @media(max-width:465px){#honors .two{grid-template-columns:38% 1fr;grid-template-areas:"intro intro" "photo note" "awards awards"}#honors h2{font-size:2rem}#honors h2 br{display:none}#honors h2 em:before{content:" "}#honors .hanfu-note{align-self:center;border-top:0;padding-top:0}#honors .hanfu-note p{font-size:.92rem}#honors .awards a{gap:9px}}
+
+.example{background:var(--wash);border:1px solid var(--line);border-radius:12px;margin-top:24px;padding:18px 20px}
+.example .eyebrow{font-size:.75rem;letter-spacing:.07em;gap:10px}
+.example .eyebrow:before{width:20px}
+.dialog-content .example h3{margin:8px 0 6px}
+.dialog-content .example p,.example label,.example output{font-size:.95rem;line-height:1.5}
+.example label,.example input,.example select,.example output,.example output span{display:block}
+.example label{margin-top:16px;font-weight:700}
+.example input,.example select{width:100%;margin:6px 0;accent-color:var(--blue)}
+.example input{min-height:30px}
+.example select{appearance:auto;position:static;opacity:1;padding:8px;background:#fff;color:var(--ink);border:1px solid #8a9eb8;border-radius:6px;height:44px}
+.example output{margin-top:12px;border-top:1px solid var(--line);padding-top:12px}
+.example output strong,.reading{color:var(--blue)}
+.reading{float:right}
+.example output span{margin-top:4px}
+.dialog-content .example small{display:block;font-size:.83rem;line-height:1.45;color:var(--sub);margin-top:12px}
+.resources .btn{padding-inline:15px;font-size:.94rem;min-height:44px;height:auto;line-height:1.3}
+@media(max-width:520px){.example{padding:14px}.resources .btn{white-space:normal;text-align:center}}
